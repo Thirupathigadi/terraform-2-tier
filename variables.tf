@@ -33,6 +33,6 @@ variable "db_name" {
 }
 
 variable "key_pair_name" {
-  description = "Name of existing EC2 key pair"
-  default     = "my-key"
+  description = "my-key.pem"
+  default     = "my-key.pem"
 }
